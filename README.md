@@ -18,7 +18,6 @@ No PDF, o telefone de contato do pesquisador foi omitido, e os rótulos gerados 
 - O arquivo é a exportação do Google Forms. A única diferença é que o carimbo de data e hora foi reduzido à data, para preservar o anonimato dos participantes, conforme o termo de consentimento.
 - O formulário não coleta nome, e-mail nem outro dado que identifique o participante. As respostas abertas estão como foram digitadas.
 - As perguntas sobre aplicativos com opções de acessibilidade e com *chatbot* aparecem três vezes no cabeçalho, uma por ramo de perfil (deficiência visual, deficiência auditiva ou surdez, e sem deficiência ou com outra deficiência). Cada participante responde só no ramo do seu perfil.
-- A pergunta sobre a instalação pela Play Store entrou no formulário depois das duas primeiras respostas, que por isso estão em branco nessa coluna.
 
 ## Referência
 
