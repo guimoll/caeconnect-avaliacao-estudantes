@@ -2,14 +2,16 @@
 
 Material da avaliação do aplicativo CAEConnect com os estudantes da FURB, descrita na subseção 3.4.2 do Trabalho de Conclusão de Curso "CAEConnect" (Bacharelado em Ciência da Computação, FURB, 2026).
 
-A avaliação usou um formulário no Google Forms, construído segundo o método RURUCAg (Costa, 2018). O formulário tem três partes: o Termo de Consentimento Livre e Esclarecido, o roteiro de uso do aplicativo e o questionário de avaliação. O termo está no Apêndice F da monografia.
+A avaliação usou um formulário no Google Forms, construído segundo o método RURUCAg (Costa, 2018). O formulário tem três partes: o Termo de Consentimento Livre e Esclarecido, o roteiro de uso do aplicativo e o questionário de avaliação. O termo também está no Apêndice F da monografia.
 
 ## Arquivos
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| [roteiro-e-perguntas.md](roteiro-e-perguntas.md) | O texto do formulário na ordem em que o participante o percorre, com a apresentação, as instruções de instalação, o roteiro de uso e todas as perguntas, cada uma com o tipo e as opções de resposta. |
+| [formulario-avaliacao.pdf](formulario-avaliacao.pdf) | O formulário completo, impresso pelo Google Forms: apresentação, termo de consentimento, perfil, instruções de instalação, roteiro de uso com as capturas de tela e todas as perguntas com as opções de resposta. |
 | [respostas.csv](respostas.csv) | As 27 respostas recebidas até 29/11/2026, uma por linha, na ordem de envio. São as respostas analisadas na monografia. |
+
+No PDF, o telefone de contato do pesquisador foi omitido, e os rótulos gerados pelo Google Forms foram traduzidos para o português. O conteúdo do formulário não foi alterado.
 
 ## Sobre as respostas
 
