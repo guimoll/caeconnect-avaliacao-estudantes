@@ -1,6 +1,4 @@
-# Roteiro de uso e perguntas do formulário
 
-Texto do formulário "Avaliação CAEConnect" no Google Forms, na ordem em que o participante o percorre. Os contatos pessoais foram omitidos. As capturas de tela do formulário aparecem descritas entre colchetes.
 
 ## Título e apresentação
 
